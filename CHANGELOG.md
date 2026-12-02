@@ -1,5 +1,45 @@
 # Changelog
 
+## 4.27.0 Changelog
+
+### Features
+- Can create group chat by add contact directly, can invite member to group by username
+- Add light theme to Keet app
+
+### Improvements
+- Improve contacts in user profile
+- Improve navigation to room
+- Show contact aliases in lobby mention previews
+- Improve tooltip popup UI
+- Improve group invite UI for invite link previews
+- Add invite preview to the new group invite link
+- Improve GIF tiles
+- To Play webm on iOS by default
+- Clean up the message options menu and move file details to the media viewer
+- Prefer last message mention name over member name in lobby previews
+- Improve join in discover communities
+- Update voice recorder UI
+- Improve on the shared group QR image with a “Scan to join on Keet” caption
+- Improve Group Settings UI
+- Improve file upload timeout and clear uploads
+- Improve to redirect to the new chat after accepting the invite
+
+### Fixes
+- Fix invite member when group has no invite
+- Fix invite entry when no link and user cannot create one
+- Fix short videos shouldn’t loop
+- Fix open profile for left members
+- Fix text input rendering flicker
+- Fix Invite card bubble width
+- Fix admin card in empty broadcast room
+- Fix chat event badge position issue
+- Fix a pasted image can’t be sent when file sharing is disabled
+- Fix android text cut off while emoji is in text
+- Leave blocked users out of group invitee search
+- Fix in-app sound when message is received
+- Clean notification sound noise
+- Fix unread banner flashes on opening a room
+
 ## 4.26.3 Changelog
 
 ### Fixes
