@@ -1,5 +1,11 @@
 # Changelog
 
+## 4.27.1 Changelog
+
+### Fixes
+- Fixed an issue preventing users from leaving disabled rooms.
+- Updated translations.
+
 ## 4.27.0 Changelog
 
 ### Features
