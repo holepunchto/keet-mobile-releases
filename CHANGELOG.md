@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.27.2 Changelog
+
+### Fixes
+- General bug fixes and stability improvements.
+
 ## 4.27.1 Changelog
 
 ### Fixes
