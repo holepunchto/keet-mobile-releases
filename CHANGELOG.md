@@ -1,5 +1,46 @@
 # Changelog
 
+## 4.28.0 Changelog
+
+### Features
+- Added identicon avatars and tips to help people recognize profiles at a glance.
+- View a user's public key directly from their profile to verify their identity.
+- Access and manage your contacts more easily from a dedicated Contacts tab.
+- Manage notifications for new DM and group invitations from Settings.
+- Deleted messages now disappear from chats without leaving a placeholder.
+
+### Improvements
+- Updated the system media picker to access photos and videos without requiring full library permissions.
+- Allow users to leave unresponsive rooms.
+- Added guided tours for identicon avatars.
+- Adjusted the sharp edge of outgoing message bubbles in DMs.
+- Replaced the "Added" label with a Message button for existing contacts.
+- Show only the first HTTP link preview in the message composer and chat bubbles.
+- Aligned onboarding tips for broadcast rooms.
+- Updated the light chat background to match the header and bottom bar.
+- Aligned code block and inline code colors with the updated design.
+- Updated light theme styling for the status bar, pinned header, and system events.
+- Updated the "Added" state of the Add Contact button to gray text.
+- Removed avatars and names from chat messages in DMs.
+- Aligned group and DM invitation notifications with the updated design.
+
+### Fixes
+- Fixed flickering in the Discover Communities list.
+- Fixed sharing image messages on Android.
+- Fixed the emoji and GIF tab bar remaining visible beneath the chat input after closing the picker.
+- Resolved test module errors after the lockfile update.
+- Fixed iOS push notifications when a cached notification token is rejected.
+- Prevented duplicate GIFs in Favorites.
+- Fixed navigation to the lobby after ignoring a chat invitation.
+- Fixed spacing and title issues in the Edit Profile Picture menu.
+- Updated the Keet logo to use a filled eye.
+- Enabled long-press on placeholder room entries to leave broken rooms.
+- Fixed the room status bar animation when swiping back to the lobby on Android.
+- Fixed configuration content overflowing its modal.
+- Fixed overlapping identity hints.
+- Aligned the group invitation joining flow with Desktop.
+- Fixed private preview text for deleted, blocked, and self-reported messages.
+
 ## 4.27.2 Changelog
 
 ### Fixes
